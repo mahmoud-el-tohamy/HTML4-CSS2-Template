@@ -1,6 +1,6 @@
 # HTML4 + CSS5 Template (ITI Assignment)
 
-This is a simple template project containing only HTML and CSS files, created as an assignment for the ITI 9-month training program (Open Source Application Development track) — Mansoura branch, Intake 46.
+This is a simple template project containing only HTML and CSS files, created as an assignment for the ITI.
 
 Project contents:
 
